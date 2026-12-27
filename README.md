@@ -1,3 +1,3 @@
-# Busway Surfer support
+# Busway Suffer support
 
-Help and privacy pages for the mobile game Busway Surfer.
+Help and privacy pages for the mobile game Busway Suffer.
