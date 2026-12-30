@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="fil">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Busway Suffer: i-download na!</title>
+<meta name="description" content="Habulin ang vandal sa EDSA! Pinoy runner game para sa iPhone at Android. Walang ads.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Busway Suffer: i-download na!">
+<meta property="og:description" content="Habulin ang vandal sa EDSA! Pinoy runner game para sa iPhone at Android. Walang ads.">
+<meta property="og:url" content="https://aldrinpa.github.io/busway-support/play/">
+<meta property="og:image" content="https://aldrinpa.github.io/busway-support/play/share.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#17204a">
+<link rel="icon" href="../icon.png">
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;align-items:center;color:#fff;text-align:center;
+font:18px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#17204a url(tall.jpg) center/cover no-repeat}
+h1{margin:0;padding:max(22px,env(safe-area-inset-top)) 16px 0;width:100%}h1 img{width:min(80vw,38vh,420px);height:auto}
+main{width:100%;padding:90px 18px max(20px,env(safe-area-inset-bottom));background:linear-gradient(transparent,#17204ae6 38%,#17204a)}
+.in{max-width:440px;margin:auto}
+p{margin:0 0 14px;font-weight:700;text-wrap:balance}
+.b{display:block;margin:0 0 12px;padding:13px 18px;border-radius:18px;background:#fff;color:#17204a;text-decoration:none;font-weight:900;font-size:23px;line-height:1.2;box-shadow:0 5px 0 #0007}
+.b small{display:block;font-size:15px;font-weight:700;opacity:.8}.b.me{background:#ffcb2e}.b:active{transform:translateY(3px);box-shadow:0 2px 0 #0007}
+.b:focus-visible{outline:4px solid #ff4fc3;outline-offset:3px}
+nav{font-size:15px}nav a{color:#fff;display:inline-block;padding:8px 10px}
+@media(min-aspect-ratio:1/1){body{background-image:url(wide.jpg)}h1{padding-top:12px}h1 img{width:min(34vh,380px)}}
+</style>
+</head>
+<body>
+<h1><img src="title.png" alt="Busway Suffer"></h1>
+<main><div class="in">
+<p id="say">Habulin ang vandal sa EDSA! Walang ads.</p>
+<a class="b" id="ios" href="https://apps.apple.com/app/id6852656824"><small>iPhone at iPad</small>App Store</a>
+<a class="b" id="android" href="https://play.google.com/store/apps/details?id=com.anehantech.busway"><small>Android</small>Google Play</a>
+<nav><a href="../">Tulong</a><a href="../privacy/">Privacy</a></nav>
+</div></main>
+<script>
+// Pick out the right store and open it. The buttons always stay, in case an app blocks the jump. Nothing is recorded.
+(function(){
+  var u=navigator.userAgent,id=/android/i.test(u)?'android':/iphone|ipad|ipod/i.test(u)||(/macintosh/i.test(u)&&navigator.maxTouchPoints>1)?'ios':'';
+  if(!id)return;
+  var b=document.getElementById(id);b.classList.add('me');b.parentNode.insertBefore(b,b.parentNode.querySelector('.b'));
+  try{if(sessionStorage.getItem('went'))return;sessionStorage.setItem('went','1')}catch(e){}
+  document.getElementById('say').textContent='Binubuksan ang '+(id==='ios'?'App Store':'Google Play')+'…';
+  setTimeout(function(){location.href=b.href},900);
+  setTimeout(function(){document.getElementById('say').textContent='Hindi bumukas? I-tap ang dilaw na button.'},3500);
+})();
+</script>
+</body>
+</html>
